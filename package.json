@@ -1,0 +1,50 @@
+{
+  "name": "forum-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "start:dev": "nodemon src/app.js",
+    "test": "vitest --run",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest --coverage",
+    "migrate": "node-pg-migrate",
+    "migrate:test": "node-pg-migrate --envPath .env.test",
+    "lint": "eslint ./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nopalogic/forum-api.git"
+  },
+  "keywords": [],
+  "author": "Naufal Adhi Ramadhan",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Nopalogic/forum-api/issues"
+  },
+  "homepage": "https://github.com/Nopalogic/forum-api#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "instances-container": "^2.0.6",
+    "jsonwebtoken": "^9.0.3",
+    "nanoid": "^5.1.7",
+    "pg": "^8.20.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^4.1.2",
+    "@vitest/eslint-plugin": "^1.6.14",
+    "eslint": "^10.1.0",
+    "eslint-config-dicodingacademy": "^0.9.5",
+    "eslint-js": "github:eslint/js",
+    "globals": "^17.4.0",
+    "node-pg-migrate": "^8.0.4",
+    "prettier": "^3.8.1",
+    "supertest": "^7.2.2",
+    "vitest": "^4.1.2"
+  }
+}
