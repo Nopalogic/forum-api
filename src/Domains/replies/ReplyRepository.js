@@ -1,3 +1,4 @@
+/* eslint-disable no-unused-vars */
 export default class ReplyRepository {
   async addReply(_newReply) {
     throw new Error('REPLY_REPOSITORY.METHOD_NOT_IMPLEMENTED');

@@ -19,6 +19,7 @@ const createAuthenticationMiddleware = (container) => {
       const payload = await authenticationTokenManager.verifyAccessToken(token);
       req.auth = { credentials: { id: payload.id } };
       return next();
+      // eslint-disable-next-line no-unused-vars
     } catch (_error) {
       return next(new AuthenticationError('access token tidak valid'));
     }
