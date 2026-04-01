@@ -1,4 +1,4 @@
-export default class AuthenticationTokenManager {
+export default class  AuthenticationTokenManager {
   async createRefreshToken(payload) {
     throw new Error('AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED');
   }
@@ -8,6 +8,10 @@ export default class AuthenticationTokenManager {
   }
 
   async verifyRefreshToken(token) {
+    throw new Error('AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED');
+  }
+
+  async verifyAccessToken(token) {
     throw new Error('AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED');
   }
 
